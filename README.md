@@ -16,9 +16,10 @@
 
 - dnn/tf_keras_DNN_BMI.ipynb
 - dnn/tf_keras_DNN_SinCos.ipynb
-- cnn/tf.keras_CNN_MNIST.ipynb
-- cnn/tf.keras_CNN_CIFAR10.ipynb
-- cnn/tf.keras_CNN_augment.ipynb
+- cnn/tf_keras_CNN_MNIST.ipynb
+- cnn/tf_keras_CNN_CIFAR10.ipynb
+- cnn/tf_keras_CNN_augment.ipynb
+- semicon/tf_keras_CNN_WM811k_small.ipynb
 
 ## Data
 
