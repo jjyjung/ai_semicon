@@ -14,12 +14,13 @@
 
 ## Source Code
 
-- dnn/tf_keras_DNN_BMI.ipynb
-- dnn/tf_keras_DNN_SinCos.ipynb
+- ffn/tf_keras_FFN_BMI.ipynb
+- ffn/tf_keras_FFN_SinCos.ipynb
 - cnn/tf_keras_CNN_MNIST.ipynb
 - cnn/tf_keras_CNN_CIFAR10.ipynb
 - cnn/tf_keras_CNN_augment.ipynb
 - semicon/tf_keras_CNN_WM811k_small.ipynb
+- semicon/tf_keras_CNN_WM811k.ipynb (과제제출)
 
 ## Data
 
