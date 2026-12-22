@@ -33,6 +33,7 @@
 
 - 제목: 반도체 이미지 불량 검출 CNN 모델 개발
 - 설명: Original WM811k Silicon Wafer Map Image 데이터셋을 대상으로 최고 성능의 CNN 모델을 개발하시오.
-- dataset: [WM811k_origin.zip](https://drive.google.com/file/d/1PYeyy5p5rtIA-dvzH2G2yNLIAPjwA4Kg/view?usp=drive_link)
+- 데이터셋: [WM811k_origin.zip](https://drive.google.com/file/d/1PYeyy5p5rtIA-dvzH2G2yNLIAPjwA4Kg/view?usp=drive_link)
+- 보고서양식: [AI_assign_CNN_WM811k_2026_홍길동.docx](https://github.com/jjyjung/ai_semicon/blob/main/assign/AI_assign_CNN_WM811k_2026_%ED%99%8D%EA%B8%B8%EB%8F%99.docx)
 - 제출방법: 결과보고서와 ipynb 소스코드를 zip을 묶어서 [Google Form](https://forms.gle/CauL3WQKiogWXaQc7)으로 제출
 - 기한: 2027년 1월 3일 18시까지
